@@ -1,0 +1,13 @@
+# ridge-wright local ignores (b84c17)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+coverage.xml
+.coverage
+.mypy_cache/
